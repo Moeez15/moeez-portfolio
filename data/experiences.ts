@@ -12,12 +12,12 @@ export const EXPERIENCES: Experience[] = [
     title: "Software Engineer",
     org: "Stealth Startup",
     location: "Remote",
-    date: "Feb 2026 – Present",
-    stack: ["Backend APIs", "Authentication", "Database Optimization"],
+    date: "Apr 2026 – Dec 2026",
+    stack: ["Node.js", "Express", "Clerk", "PostgreSQL", "Prisma"],
     bullets: [
-      "Built and maintained backend APIs supporting core application functionality and product workflows across 15+ production endpoints, implementing core business logic",
-      "Implemented secure authentication and authorization for user access and protected API endpoints",
-      "Optimized database queries, indexes, and schema structure, reducing query latency by 30% and improving overall database performance by 20%",
+      "Engineered backend infrastructure for real-time AI therapists using Node.js and Express, developing 15+ production REST API endpoints to enable personalized AI personas and emotion-aware avatar interactions",
+      "Integrated Clerk authentication and implemented authorization controls to secure API endpoints and user data",
+      "Optimized PostgreSQL database performance using Prisma, refining queries, indexing strategies, and schema design to reduce query latency by 30% and improve overall database performance by 20%",
     ],
   },
   {
@@ -66,6 +66,18 @@ export const EXPERIENCES: Experience[] = [
       "Supported 100+ students in learning database concepts such as ER modeling, relational design, and SQL querying",
       "Led discussion and debugging sessions to resolve SQL and database management issues",
       "Guided students through complex database design and implementation challenges during office hours",
+    ],
+  },
+  {
+    title: "SWAT Technician",
+    org: "Virginia Tech College of Engineering",
+    location: "Blacksburg, VA",
+    date: "Jan 2024 – Sep 2025",
+    stack: ["ServiceNow", "IT Support", "Troubleshooting"],
+    bullets: [
+      "Resolved 200+ software issues for faculty and students, ensuring high system uptime",
+      "Used ServiceNow to handle IT tickets with a 95%+ resolution rate for network and OS problems",
+      "Improved troubleshooting workflows, reducing recurring software-related tickets by 20%",
     ],
   },
 ];
